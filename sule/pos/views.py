@@ -466,21 +466,6 @@ def report_detail(request, report_type):
 
 
 #dowload pdf report
-from io import BytesIO
-from datetime import timedelta
-from django.shortcuts import redirect
-from django.contrib import messages
-from django.contrib.auth.decorators import login_required
-from django.http import HttpResponse
-from django.utils import timezone
-from django.db.models import Sum
-
-from reportlab.lib import colors
-from reportlab.lib.pagesizes import A4
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
-from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
-
-from .models import Sale, Expense
 
 
 @login_required
