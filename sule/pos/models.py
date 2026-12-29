@@ -31,7 +31,7 @@ class Product(models.Model):
     brand=models.CharField(max_length=100)
     category=models.ForeignKey(Category, on_delete=models.PROTECT, related_name='products')
     size=models.CharField(max_length=50, blank=True)
-    code=models.CharField(max_length=50, unique=True)
+    code=models.CharField(max_length=50, unique=True, null=True, blank=True)
     buying_price=models.DecimalField(max_digits=10, decimal_places=2)
     selling_price=models.DecimalField(max_digits=10, decimal_places=2)
     stock_quantity=models.PositiveBigIntegerField(default=0)

@@ -294,7 +294,7 @@ def products(request):
         brand=request.POST.get('brand')
         category_id=request.POST.get('category')
         size=request.POST.get('size')
-        code=request.POST.get('code')
+        code=(request.POST.get('code') or '').strip() or None
         buying_price=request.POST.get('buying_price')
         selling_price=request.POST.get('selling_price')
         stock_quantity=request.POST.get('stock_quantity')
